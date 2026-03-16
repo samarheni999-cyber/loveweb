@@ -1,0 +1,52 @@
+body{
+text-align:center;
+font-family:Arial;
+background-color:#ffe6f0;
+overflow:hidden; /* باش الزر No ما يخرجش من الشاشة */
+}
+
+img{
+width:200px;
+margin-top:40px;
+}
+
+h1{
+margin-top:20px;
+}
+
+.buttons{
+margin-top:30px;
+position:relative;
+height:200px;
+}
+
+button{
+padding:10px 20px;
+font-size:18px;
+margin:10px;
+cursor:pointer;
+position:absolute;
+}
+
+.no{
+position:absolute;
+}
+
+#message{
+font-size:30px;
+color:red;
+margin-top:30px;
+display:none;
+}
+
+.heart{
+position:absolute;
+color:red;
+font-size:24px;
+animation: floatUp 2s linear forwards;
+}
+
+@keyframes floatUp{
+0% {transform: translateY(0);}
+100% {transform: translateY(-200px); opacity:0;}
+}
